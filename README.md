@@ -173,6 +173,17 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 실시�
 
 <br>
 
+
+## GitHub Contributions
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/39d353/jss229510"
+       width="100%"
+       alt="GitHub Contributions" />
+</div>
+
+<br>
+
 ## Contact
 
 <div align="center">
