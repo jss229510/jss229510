@@ -1,401 +1,261 @@
-# 소주성 GitHub 포트폴리오
 
-### 웹 서비스의 프론트엔드부터 백엔드, 데이터베이스까지 전체적인 구조를 이해하고 구현할 수 있는 풀스택 개발자를 목표로 하고 있습니다.
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&text=SO%20JUSEONG&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descSize=20&descAlignY=58" width="100%" />
+</div>
 
-정보통신공학을 전공하며 웹프로그래밍을 중심으로 다양한 기술을 학습하고 프로젝트를 통해 실제 서비스 개발 과정을 경험하고 있습니다.
+## 👋 About Me
 
-프론트엔드에서 사용자에게 제공되는 화면과 기능을 구현하는 것뿐만 아니라, 사용자의 요청이 백엔드로 전달되고 서버에서 비즈니스 로직과 데이터를 처리한 뒤 데이터베이스와 연결되는 전체적인 흐름을 이해하는 것을 중요하게 생각하고 있습니다.
+안녕하세요. 서비스의 전체적인 흐름을 이해하고 구현하는 풀스택 개발자를 목표로 하고 있는 **소주성**입니다.
 
-특정 기술 하나에만 집중하기보다는 **프론트엔드, 백엔드, 데이터베이스를 하나의 서비스 구조로 연결하여 직접 구현할 수 있는 개발 역량**을 갖추는 것을 목표로 하고 있습니다.
+정보통신공학을 전공하고 있으며, React와 Spring Boot를 중심으로 프론트엔드부터 백엔드, 데이터베이스까지 다양한 개발 경험을 쌓고 있습니다.
 
-현재는 React와 JavaScript를 활용한 프론트엔드 개발, Java와 Spring Boot를 활용한 백엔드 개발, Oracle 및 MySQL을 활용한 데이터베이스, Python을 활용한 데이터 수집 및 처리 등을 학습하며 웹 서비스 개발에 필요한 전반적인 기술을 경험하고 있습니다.
+프로젝트를 통해 사용자 화면 구현, REST API 연동, 데이터베이스 설계 및 데이터 수집을 경험했으며, 현재는 LLM과 RAG를 활용한 AI 서비스 개발을 학습하고 있습니다.
 
-또한 Git과 GitHub를 활용하여 프로젝트의 버전 관리와 협업 과정을 익히고 있으며, 프로젝트의 결과뿐만 아니라 개발 과정에서 발생한 문제와 해결 방법까지 기록하면서 실질적인 개발 경험을 쌓아가고 있습니다.
+단순히 기능을 구현하는 것에 그치지 않고, 기술을 사용하는 이유와 문제의 원인을 이해하며 지속적으로 성장하는 개발자가 되고자 합니다.
 
----
+<br>
 
-# 기술
+## 🛠️ Tech Stacks
 
-### 프로그래밍 언어
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square\&logo=java\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logoColor=white)
+### Languages
 
-### 프론트엔드
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-64748B?style=for-the-badge&logoColor=white" />
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
+### Frontend
 
-### 백엔드
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+<br>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express\&logoColor=white)
+### Backend
 
-### 데이터베이스
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_API-2563EB?style=for-the-badge&logoColor=white" />
 
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square\&logo=oracle\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
+### Database
 
-### 데이터 수집 및 처리
+<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square\&logo=playwright\&logoColor=white)
+### Data Processing & Crawling
 
-### 개발 도구
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)
+### Development Tools
 
----
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white" />
+<br>
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
+<img src="https://img.shields.io/badge/DataGrip-000000?style=for-the-badge&logo=datagrip&logoColor=white" />
 
-# 개발 관심 분야
+### Design & Collaboration
 
-현재 웹 서비스 개발에 필요한 다양한 영역을 경험하며 풀스택 개발자로 성장하는 것을 목표로 하고 있습니다.
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 
-### 프론트엔드 개발
+</div>
 
-사용자가 직접 접하는 웹 화면과 기능을 설계하고 구현하는 과정에 관심이 있습니다.
+<br>
 
-React를 활용하여 컴포넌트 기반으로 화면을 구성하고, 사용자의 입력에 따라 화면이 동적으로 변화하도록 구현하는 방법을 학습하고 있습니다.
+## 🚀 Projects
 
-단순히 화면을 만드는 것을 넘어 백엔드에서 전달되는 데이터를 실제 서비스 화면과 연결하고, 사용자가 자연스럽게 서비스를 이용할 수 있는 UI를 구현하는 것을 목표로 하고 있습니다.
+### 01. PC 조립 및 부품 리셀 플랫폼
 
-### 백엔드 개발
+사용자의 예산과 사용 목적에 맞는 PC 구성을 추천하고, 부품 정보 및 가격 비교, 중고 부품 거래 기능을 제공하는 웹 서비스입니다.
 
-Spring Boot를 중심으로 서버 애플리케이션을 구현하면서 클라이언트의 요청을 처리하고 필요한 데이터를 전달하는 서버 구조를 학습하고 있습니다.
+**Tech Stack**
 
-REST API를 설계하고 구현하는 과정에서 Controller, Service, Repository와 같은 계층별 역할을 이해하고, 프론트엔드와 데이터베이스 사이에서 백엔드가 어떤 역할을 수행하는지 익히고 있습니다.
+`React` `Vite` `Java` `Spring Boot` `Oracle` `Python` `Pandas` `Playwright`
 
-기존에 경험한 Node.js와 Express 기반 서버 개발과 Spring Boot의 구조를 비교하며 백엔드 개발에 대한 이해를 넓히고 있습니다.
+**주요 기능**
 
-### 데이터베이스
+- PC 부품 데이터 수집 및 정제
+- 사용자 맞춤형 PC 견적 추천
+- 부품 간 호환성 확인
+- 부품 가격 및 가격 이력 조회
+- 중고 부품 거래 기능
 
-웹 서비스에서 사용되는 데이터를 효율적으로 저장하고 관리하기 위해 Oracle과 MySQL을 활용한 데이터베이스 설계와 SQL을 학습하고 있습니다.
+**담당 역할**
 
-테이블 구조와 데이터 간 관계를 설계하고, 백엔드와 데이터베이스를 연결하여 실제 서비스에서 데이터를 조회하고 저장하는 과정을 경험하고 있습니다.
+- Oracle 데이터베이스 구조 및 테이블 설계
+- Python과 Playwright 기반 PC 부품 데이터 수집
+- 수집 데이터 정제 및 데이터베이스 저장
+- React 기반 프론트엔드 기능 구현
+- 프론트엔드와 백엔드 API 연동
+- Spring Boot 기반 백엔드 개발 참여
 
-### 데이터 처리 및 수집
-
-Python과 Playwright, Pandas 등을 활용하여 웹 데이터를 수집하고 정제하는 경험도 함께 쌓고 있습니다.
-
-외부에서 수집한 데이터를 서비스에서 활용할 수 있는 형태로 가공하고 데이터베이스에 저장하는 과정을 통해 웹 서비스에서 데이터가 활용되는 전체적인 흐름을 이해하고 있습니다.
-
----
-
-# 프로젝트
-
-## PC 조립 및 부품 리셀 플랫폼
-
-PC 부품 정보를 수집하고 정제한 뒤 데이터베이스에 저장하여, 사용자의 예산과 사용 목적에 적합한 PC 구성을 추천하고 부품 정보를 제공하는 웹 서비스를 개발하고 있습니다.
-
-단순한 상품 조회 서비스가 아니라 **프론트엔드, 백엔드, 데이터베이스, 데이터 수집 과정을 하나의 서비스 구조로 연결하는 것**을 목표로 프로젝트를 진행하고 있습니다.
-
-### 주요 기능
-
-* PC 부품 데이터 수집 및 정제
-* 부품 및 제품 사양 데이터 관리
-* 부품 가격 이력 관리
-* 예산 및 사용 목적 기반 PC 구성 추천
-* PC 부품 간 호환성 확인
-* 부품 상세 정보 조회
-* 중고 부품 거래 기능
-
-### 주요 기술
-
-`React` `JavaScript` `Java` `Spring Boot` `Oracle` `Python` `Pandas` `Playwright`
-
-### 담당 역할
-
-* Oracle 데이터베이스 구조 및 테이블 설계
-* 부품, 사양, 가격 이력, 견적 등의 데이터 구조 설계
-* 기본키, 외래키, 제약조건 등 데이터베이스 제약조건 구성
-* Danawa 기반 PC 부품 데이터 수집 과정 구현
-* Python 및 Playwright를 활용한 크롤링 작업
-* 수집 데이터의 정제 및 데이터베이스 입력을 위한 형태 변환
-* React 기반 프론트엔드 기능 구현
-* 프론트엔드와 백엔드 간 데이터 흐름 이해 및 기능 연동
-* Spring Boot 기반 백엔드 개발 학습 및 구현
-
-### 서비스 구조
-
-외부에서 PC 부품 데이터를 수집하고 필요한 형태로 정제한 뒤 Oracle 데이터베이스에 저장합니다.
-
-이후 Spring Boot 기반의 백엔드에서 데이터베이스의 정보를 조회하고 필요한 비즈니스 로직을 처리하여 React 프론트엔드에 전달합니다.
-
-전체적인 서비스 흐름은 다음과 같습니다.
-
-**사용자 → React → Spring Boot → Oracle**
-
-데이터 수집 과정은 별도로
-
-**외부 데이터 → Playwright → Python / Pandas → Oracle**
-
-형태로 구성하고 있습니다.
-
-### 주요 학습 및 경험
-
-* React 기반 프론트엔드 구현
-* Spring Boot 기반 백엔드 학습 및 구현
-* REST API 설계 및 구현
-* 프론트엔드와 백엔드 간 데이터 통신
-* Oracle 데이터베이스 설계 및 활용
-* SQL을 활용한 데이터 처리
-* 외부 웹 데이터 수집 및 정제
-* 데이터베이스와 서버 연동
-* 사용자 요구사항을 기능으로 구체화하는 과정 경험
-
-[프로젝트 저장소](https://github.com/jss229510/soldesk)
+<a href="https://github.com/jss229510/soldesk">
+  <img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
 
 ---
 
-## Refresh
+### 02. Refresh | 스마트 식물 관리 서비스
 
-식물의 상태를 확인하고 필요한 시점에 자동으로 물을 공급할 수 있도록 설계한 스마트 식물 관리 시스템입니다.
+ESP32 기반 스마트 화분과 애플리케이션을 연동하여 식물의 상태를 확인하고 자동 및 수동 급수 기능을 제공하는 스마트 식물 관리 서비스입니다.
 
-하드웨어와 소프트웨어를 결합하여 실제 식물 관리 환경에서 활용할 수 있는 서비스를 구현하는 것을 목표로 하며, 센서와 ESP32를 통해 식물 상태를 확인하고 애플리케이션을 통해 급수 및 관리 기능을 제공하도록 구성하고 있습니다.
+**Tech Stack**
 
-### 주요 기능
+`React` `React Native` `Expo` `Node.js` `Express` `MySQL` `ESP32`
 
-* 자동 급수
-* 수동 급수
-* 식물 상태 확인
-* 식물 상태 기반 알림
-* 식물 이미지 기반 AI 진단
-* 급수 및 진단 기록 관리
-* BLE를 이용한 하드웨어 통신
+**주요 기능**
 
-### 주요 기술
+- 자동 및 수동 급수
+- 식물 상태 모니터링
+- 센서 데이터 대시보드
+- AI 기반 식물 이미지 진단
+- 급수 및 진단 기록 관리
+- 사용자 커뮤니티
 
-`React` `JavaScript` `ESP32` `BLE` `Database`
+**담당 역할**
 
-### 담당 역할
+- 프론트엔드 화면 및 사용자 기능 전반 구현
+- React Native 기반 모바일 애플리케이션 구현
+- 백엔드 API 연동 및 데이터 처리
+- 식물 상태 및 센서 데이터 시각화
+- 급수 제어 및 기록 관리 화면 구현
+- 커뮤니티 게시글, 댓글, 좋아요 기능 구현
 
-* 애플리케이션 화면 및 사용자 기능 구현
-* BLE를 이용한 ESP32와 애플리케이션 간 연결 과정 구현
-* 하드웨어에서 전달되는 데이터 처리
-* 자동 급수 및 수동 급수 기능 연동
-* 식물 상태 및 급수 정보가 서비스에서 활용될 수 있도록 데이터 흐름 구성
-* 급수 및 진단 기록을 확인할 수 있는 기능 구현
-* 프로젝트 기능 간 연결 및 전체 서비스 흐름 파악
-
-### 주요 학습 및 경험
-
-* 사용자 화면 구현
-* 애플리케이션과 하드웨어 간 통신
-* BLE 기반 데이터 송수신
-* 서버와 데이터 저장 구조에 대한 이해
-* 실제 사용 환경을 고려한 서비스 기능 설계
-* 소프트웨어와 하드웨어를 연계한 프로젝트 경험
+<a href="https://github.com/jss229510/mobile-app">
+  <img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
 
 ---
 
-## Dog Finders
+### 03. Dog Finders | 반려견 산책 매칭 서비스
 
-반려견을 키우는 사용자들이 산책 상대를 찾고 관련 정보를 공유할 수 있도록 개발한 웹 서비스입니다.
+반려견을 키우는 사용자들이 산책 상대를 모집하고 관련 정보를 공유할 수 있도록 개발한 웹 서비스입니다.
 
-회원과 반려견 정보를 기반으로 산책 모집 기능을 제공하고, 게시글과 댓글 및 참여 기능을 통해 사용자 간 상호작용이 이루어질 수 있도록 설계했습니다.
-
-### 주요 기능
-
-* 회원 관리
-* 반려견 정보 관리
-* 산책 모집 게시글
-* 댓글 기능
-* 모집 참여 관리
-* 사용자 및 반려견 데이터 관리
-* 위치 기반 기능
-
-### 주요 기술
+**Tech Stack**
 
 `JavaScript` `Node.js` `Express` `TypeORM` `MySQL`
 
-### 담당 역할
+**주요 기능**
 
-* Node.js 및 Express 기반 백엔드 구조 학습 및 구현
-* 회원 및 사용자 데이터 처리
-* TypeORM을 활용한 엔티티 구성
-* 데이터베이스 테이블과 엔티티 간 관계 설계
-* 회원 관련 API 및 서버 로직 구현
-* 클라이언트 요청에 따른 데이터 처리
-* MySQL 데이터베이스 연동
-* 로그인 및 사용자 관리 기능 구현 과정 참여
+- 회원 및 반려견 정보 관리
+- 산책 모집 게시글
+- 댓글 및 모집 참여 기능
+- 위치 기반 서비스
 
-### 주요 학습 및 경험
+**담당 역할**
 
-* 웹 서비스 기본 구조 이해
-* 프론트엔드와 백엔드 간 데이터 전달
-* REST API 기반 서버 구조 이해
-* ORM을 이용한 엔티티 설계
-* 데이터베이스 관계 구성
-* 클라이언트 요청에 따른 서버 처리
-* 웹 서비스 기능을 실제 코드로 구현하는 과정 경험
+- Node.js 및 Express 기반 백엔드 개발
+- 회원 관련 API 및 서버 로직 구현
+- TypeORM 기반 엔티티 구성
+- 데이터베이스 관계 설계 및 MySQL 연동
+- 로그인 및 사용자 관리 기능 구현 참여
 
-[프로젝트 저장소](https://github.com/jss229510/dog-finders)
+> Private Repository
 
 ---
 
-## Mole Game
+### 04. Mole Game | 두더지 잡기 게임
 
-게임 개발 과정과 프로그래밍에 대한 이해를 높이기 위해 진행한 프로젝트입니다.
+Java를 활용하여 사용자 입력 처리와 게임 상태 관리, 기본적인 프로그램 동작 로직을 구현한 프로젝트입니다.
 
-사용자의 입력에 따라 게임 상태가 변화하는 기본적인 구조를 구현하며 게임 개발 과정에서 필요한 로직 설계와 기능 구현을 경험했습니다.
+**Tech Stack**
 
-### 주요 기술
+`Java`
 
-`Java` `Game Development`
+**담당 역할**
 
-### 담당 역할
+- 게임 동작 및 조건 처리 로직 구현
+- 사용자 입력에 따른 게임 상태 관리
+- 기능별 프로그램 구조 설계
+- 오류 수정 및 기능 개선
 
-* 게임의 기본적인 동작 로직 구현
-* 사용자 입력에 따른 게임 상태 변화 구현
-* 게임 기능별 로직 구성
-* 게임 진행 흐름 및 조건 처리
-* 기능 구현 과정에서 발생하는 오류 수정 및 개선
-* 게임 개발을 위한 기본적인 프로그램 구조 학습
+<a href="https://github.com/jss229510/Mole-Game">
+  <img src="https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
 
-### 주요 학습 및 경험
+<br>
 
-* 사용자 입력 처리
-* 게임 상태 관리
-* 기능별 로직 구현
-* 프로그램 흐름 설계
-* 게임 개발 과정에 대한 이해
+## 📚 Currently Learning
 
-[프로젝트 저장소](https://github.com/jss229510/Mole-Game)
+현재 풀스택 개발 역량을 기반으로 AI 기술을 활용한 웹 서비스 개발을 학습하고 있습니다.
 
----
+<div align="center">
 
-# 개발 과정에서 중요하게 생각하는 부분
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LLM-2563EB?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-475569?style=for-the-badge&logoColor=white" />
+<br>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logoColor=white" />
 
-### 1. 서비스 전체 흐름 이해
+</div>
 
-프론트엔드와 백엔드, 데이터베이스를 각각 별개의 기술로 보는 것이 아니라 하나의 서비스 안에서 서로 연결되는 구성 요소로 이해하려고 합니다.
+- LLM 기반 AI 애플리케이션 개발
+- LangChain을 활용한 LLM 서비스 구현
+- RAG 기반 문서 검색 및 답변 생성
+- 임베딩 및 벡터 데이터베이스 활용
+- Python 기반 머신러닝 및 데이터 분석
+- Spring Boot 기반 백엔드 개발 역량 강화
 
-사용자의 요청이 화면에서 발생하고, 서버에서 처리되며, 필요한 데이터가 데이터베이스와 연결되고 다시 사용자에게 결과가 전달되는 전체적인 흐름을 이해하는 것을 중요하게 생각합니다.
+<br>
 
-### 2. 직접 구현하며 학습하기
+## 🎓 Education
 
-새로운 기술을 공부할 때 개념을 학습하는 것에서 끝내지 않고 실제 프로젝트에 적용하면서 이해하려고 합니다.
+| Institution | Major / Course | Status |
+| :--- | :--- | :--- |
+| 성결대학교 | 정보통신공학과 | 2027년 졸업 예정 |
+| 솔데스크 | AI · LLM & RAG 관련 개발자 교육과정 | 수강 중 |
 
-기능을 직접 구현하고 실행하는 과정에서 부족한 부분을 발견하고, 이를 다시 공부하여 개선하는 과정을 통해 기술에 대한 이해를 높이고 있습니다.
+<br>
 
-### 3. 문제의 원인을 파악하기
+## 💡 Development Values
 
-개발 과정에서 오류가 발생했을 때 단순히 코드를 수정하는 것에 그치지 않고 어떤 과정에서 문제가 발생했는지 확인하고 원인을 파악하려고 합니다.
+- **서비스 전체 흐름 이해** — 프론트엔드, 백엔드, 데이터베이스를 하나의 서비스 구조로 이해합니다.
+- **문제 해결 중심 개발** — 오류를 수정하는 것뿐만 아니라 발생 원인을 파악하고 해결 과정을 기록합니다.
+- **지속적인 학습** — 새로운 기술을 학습하고 실제 프로젝트에 적용하며 개발 역량을 높입니다.
+- **협업과 소통** — Git과 GitHub를 활용한 버전 관리와 팀원 간의 원활한 소통을 중요하게 생각합니다.
 
-문제의 원인을 이해하고 해결 방법을 기록하여 비슷한 상황에서 스스로 해결할 수 있는 능력을 키우는 것을 중요하게 생각합니다.
+<br>
 
-### 4. 협업과 버전 관리
+## 📫 Contact
 
-Git과 GitHub를 활용하여 프로젝트의 변경 사항을 관리하고 다른 팀원과 코드를 공유하는 과정을 경험하고 있습니다.
+<div align="center">
 
-프로젝트에서 코드 관리와 협업이 개발 결과만큼 중요하다는 점을 이해하고, 체계적인 버전 관리와 프로젝트 정리를 익히고 있습니다.
+<a href="mailto:jss229510@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/jss229510">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
----
+</div>
 
-# 학습 및 자격증
+<br>
 
-현재 전공 수업과 프로젝트를 병행하며 웹 개발에 필요한 다양한 기술을 학습하고 있습니다.
+## 🏅 GitHub Stats
 
-### 현재 학습 중
+<div align="center">
 
-* 정보처리기사 실기
-* SQLD
-* Java
-* Spring Boot
-* React
-* JavaScript
-* Oracle Database
-* SQL
-* Git / GitHub
-* Python 기반 데이터 처리
+  <img src="https://github-readme-stats.vercel.app/api?username=jss229510&show_icons=true&bg_color=0F172A&title_color=60A5FA&text_color=E2E8F0&icon_color=60A5FA&border_color=334155&rank_icon=github" width="48%" />
 
-현재는 특히 **Spring Boot를 활용한 백엔드 개발과 React를 활용한 프론트엔드 개발**을 함께 학습하면서 풀스택 개발에 필요한 기반을 다지고 있습니다.
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jss229510&layout=compact&bg_color=0F172A&title_color=60A5FA&text_color=E2E8F0&border_color=334155" width="40%" />
 
----
+</div>
 
-# 학습 목표
+<br>
 
-현재는 웹 개발의 각 영역을 폭넓게 경험하는 단계에서 한 단계 더 나아가, 프론트엔드와 백엔드, 데이터베이스를 하나의 서비스 구조 안에서 연결하여 직접 구현할 수 있는 능력을 갖추는 것을 목표로 하고 있습니다.
-
-### 단기 목표
-
-* Java 및 Spring Boot 기반 백엔드 개발 능력 향상
-* REST API 설계 및 구현 능력 향상
-* React 기반 프론트엔드 구현 능력 향상
-* 프론트엔드와 백엔드 간 데이터 통신 이해
-* Oracle 및 SQL 활용 능력 향상
-* Git과 GitHub를 이용한 협업 경험 확대
-* 프로젝트의 완성도와 문서화 수준 향상
-
-### 장기 목표
-
-사용자의 요구사항을 분석하고 이를 실제 웹 서비스로 구현할 수 있는 **풀스택 개발자**로 성장하는 것을 목표로 하고 있습니다.
-
-프론트엔드에서 사용자 경험을 고려한 화면을 구현하고, 백엔드에서 안정적인 비즈니스 로직과 API를 설계하며, 데이터베이스까지 효율적으로 연결할 수 있는 개발 역량을 갖추고자 합니다.
-
-또한 새로운 기술을 단순히 사용하는 것에 그치지 않고, 각 기술이 필요한 이유와 장단점을 이해하고 프로젝트의 목적에 맞는 기술을 선택할 수 있는 개발자로 성장하고자 합니다.
-
----
-
-# 개발 방향
-
-앞으로는 웹프로그래밍에 대한 기본기를 더욱 탄탄하게 만들고, 실제 서비스를 처음부터 끝까지 구현할 수 있는 경험을 쌓아가고자 합니다.
-
-현재 진행하고 있는 프로젝트를 통해 프론트엔드 화면 구현, 백엔드 서버 개발, 데이터베이스 설계, 외부 데이터 수집 및 처리 등 웹 서비스 개발에 필요한 다양한 영역을 경험하고 있습니다.
-
-앞으로도 각각의 기술을 개별적으로 공부하는 것에 그치지 않고 **하나의 서비스를 기획하고 설계한 뒤 프론트엔드부터 백엔드와 데이터베이스까지 연결하여 완성할 수 있는 역량**을 키워나갈 계획입니다.
-
-프로젝트를 완성하는 과정에서는 기능 구현뿐만 아니라 코드 구조, 데이터 흐름, 사용자 경험, 유지보수 가능성 등을 함께 고려하며 개발 역량을 발전시키고자 합니다.
-
----
-
-# GitHub 활동
-
-프로젝트의 소스 코드와 개발 과정에서 학습한 내용을 GitHub에 지속적으로 기록하고 있습니다.
-
-프로젝트가 진행될수록 기능 구현뿐만 아니라 프로젝트 구조, 기술 선택의 이유, 데이터 흐름, 문제 해결 과정과 개선 사항 등을 함께 정리하여 하나의 프로젝트에서 얻은 경험을 다음 프로젝트에서도 활용할 수 있도록 관리하고 있습니다.
-
-앞으로도 학습과 프로젝트 진행 과정에서 얻은 경험을 꾸준히 기록하며, 실제 서비스를 구현할 수 있는 풀스택 개발자로 성장해 나가는 과정을 GitHub에 남겨갈 예정입니다.
-
-[GitHub](https://github.com/jss229510)
-
----
-
-# 앞으로 추가할 내용
-
-프로젝트가 완성된 이후에는 각 프로젝트 README에 다음과 같은 내용을 추가하여 프로젝트의 기술적 내용을 구체적으로 정리할 예정입니다.
-
-* 프로젝트 개요
-* 개발 배경 및 목표
-* 프로젝트 기간 및 참여 인원
-* 기술 스택
-* 시스템 구성도
-* 서비스 전체 흐름
-* 프론트엔드 구조
-* 백엔드 구조
-* 데이터베이스 ERD
-* 주요 테이블 및 관계
-* API 명세
-* 주요 기능
-* 구현 화면
-* 담당 역할
-* 개발 과정에서 발생한 문제
-* 문제 해결 과정
-* 기술 선택 이유
-* 프로젝트를 통해 배운 점
-* 개선할 부분 및 향후 계획
-
-프로젝트의 결과뿐만 아니라 **왜 이러한 구조로 설계했는지, 어떤 문제를 해결하기 위해 어떤 기술을 사용했는지, 각 기술이 서비스에서 어떤 역할을 담당하는지**까지 기록하는 것을 목표로 하고 있습니다.
-
----
-
-# Contact
-
-GitHub
-https://github.com/jss229510
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer" width="100%" />
+</div>
