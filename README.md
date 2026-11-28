@@ -90,7 +90,7 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 식물 �
 
 <br>
 
-## 🛠️ Tech Stacks
+## Tech Stacks
 
 <div align="center">
 
