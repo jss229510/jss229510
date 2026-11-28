@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&text=SO%20JUSEONG&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descSize=20&descAlignY=58" width="100%" />
 </div>
 
-## 👋 About Me
+## About Me
 
 안녕하세요. 서비스의 전체적인 흐름을 이해하고 구현하는 풀스택 개발자를 목표로 하는 **소주성**입니다.
 
@@ -13,7 +13,7 @@ React와 Spring Boot를 기반으로 웹 서비스를 개발하며, REST API 구
 
 <br>
 
-## 🚀 Projects
+## Projects
 
 ### 01. PartZone | PC 부품 통합 및 맞춤형 견적 추천 플랫폼
 
@@ -124,7 +124,7 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 식물 �
 
 <br>
 
-## 📚 Currently Learning
+## Currently Learning
 
 - LLM 및 OpenAI API 기반 AI 서비스 개발
 - LangChain을 활용한 AI 애플리케이션 구현
@@ -136,7 +136,7 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 식물 �
 
 <br>
 
-## 🎓 Education
+## Education
 
 | 교육기관 | 전공 및 교육과정 | 기간 |
 | :--- | :--- | :--- |
@@ -145,7 +145,7 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 식물 �
 
 <br>
 
-## 📊 GitHub Contributions
+## GitHub Contributions
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contributions" />
@@ -153,7 +153,7 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 식물 �
 
 <br>
 
-## 📫 Contact
+## Contact
 
 <div align="center">
 
