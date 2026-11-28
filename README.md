@@ -174,34 +174,6 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 실시�
 <br>
 
 
-## GitHub Contributions
-
-<div align="center">
-
-  <img src="https://ghchart.rshah.org/39d353/jss229510" width="100%" alt="GitHub Contributions" />
-
-  <br><br>
-
-  <a href="https://github.com/jss229510?tab=overview&from=2026-01-01&to=2026-12-31">
-    <img src="https://img.shields.io/badge/2026-2563EB?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/jss229510?tab=overview&from=2025-01-01&to=2025-12-31">
-    <img src="https://img.shields.io/badge/2025-0F172A?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/jss229510?tab=overview&from=2024-01-01&to=2024-12-31">
-    <img src="https://img.shields.io/badge/2024-0F172A?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/jss229510?tab=overview&from=2023-01-01&to=2023-12-31">
-    <img src="https://img.shields.io/badge/2023-0F172A?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/jss229510?tab=overview&from=2022-01-01&to=2022-12-31">
-    <img src="https://img.shields.io/badge/2022-0F172A?style=for-the-badge" />
-  </a>
-
-</div>
-
-<br>
-
 ## Contact
 
 <div align="center">
