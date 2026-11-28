@@ -24,7 +24,7 @@ PC 부품 정보 조회부터 맞춤형 견적 추천, 부품 호환성 확인, 
 | 개발 기간 | 2026.08.03 ~ 2026.10.30 |
 | 팀 구성 | 6인 팀 프로젝트 |
 | 담당 분야 | 팀장 / 백엔드 개발 / 데이터 수집 / API 연동 |
-| Frontend | React, JavaScript, Tailwind CSS |
+| Frontend | React, JavaScript, Vite, Tailwind CSS |
 | Backend | Java, Spring Boot, Spring Security, Spring Data JPA |
 | Database | Oracle |
 | Data | Python, Playwright, Pandas |
@@ -35,6 +35,7 @@ PC 부품 정보 조회부터 맞춤형 견적 추천, 부품 호환성 확인, 
 - 팀장으로서 개발 일정 및 기능 통합 관리
 - Spring Boot 기반 REST API 구현 및 프론트엔드 연동
 - Spring Security와 JWT 기반 로그인 및 인증 기능 구현
+- Playwright·Pandas 기반 부품 데이터 수집 및 정제
 - 사용자별 장바구니 및 카카오페이 테스트 결제 기능 구현
 - 서버 기준 결제 금액 검증 및 중복 승인 방지 로직 구현
 
@@ -48,44 +49,72 @@ PC 부품 정보 조회부터 맞춤형 견적 추천, 부품 호환성 확인, 
 - **문제:** 클라이언트 요청 금액과 실제 상품 금액의 불일치 및 중복 승인 가능성
 - **원인:** 클라이언트 입력값에 대한 검증 부족과 동시 결제 요청
 - **해결:** 서버 기준 결제 금액 재계산, 비관적 락(PESSIMISTIC_WRITE) 및 결제 상태 검증 적용
-- **결과:** 서버 데이터를 기준으로 결제 금액을 검증하고, 동일 결제 건에 대한 중복 승인 요청을 방지하도록 구현
+- **결과:** 서버 기준 결제 금액 검증 및 동일 결제 건에 대한 중복 승인 방지 로직 구현
 
 </details>
 
 <br>
 
 <a href="https://github.com/jss229510/soldesk">
-  <img src="https://img.shields.io/badge/View_Repository-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/PartZone_Repository-0F172A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 ---
 
-### 02. Refresh | 스마트 식물 관리 서비스
+### 02. Refresh | IoT 스마트 식물 관리 서비스
 
-ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 식물 상태 모니터링, 자동 및 수동 급수, AI 기반 식물 진단 기능을 제공하는 서비스입니다.
+ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 실시간 환경 모니터링, 자동 및 수동 급수, AI 기반 식물 상담 기능을 제공하는 서비스입니다.
 
 | 구분 | 내용 |
 | :--- | :--- |
-| 개발 기간 | [개발 기간] |
+| 개발 기간 | 2026.03.02 ~ 2026.05.15 |
 | 팀 구성 | 5인 팀 프로젝트 |
 | 담당 분야 | 프론트엔드 개발 / API 연동 |
-| Frontend | React, JavaScript, HTML, CSS |
+| Frontend | React, JavaScript, Vite, CSS, Context API |
 | Backend | Node.js, Express |
 | Database | MySQL |
-| Hardware | ESP32, BLE |
+| IoT / Communication | ESP32, Web Bluetooth API |
+| AI | Hugging Face |
 
 **담당 역할**
 
-- React 기반 프론트엔드 화면 및 사용자 기능 전반 구현
-- 백엔드 REST API 연동 및 응답 데이터 처리
-- 센서 데이터 대시보드 및 차트 구현
-- 자동·수동 급수 제어 및 기록 관리 화면 구현
-- 커뮤니티 게시글, 댓글 및 좋아요 기능 구현
+- React 기반 프론트엔드 전체 페이지 개발
+- REST API 연동 및 식물 정보·센서 데이터 처리
+- 식물 관리 대시보드, 성장 리포트 및 커뮤니티 구현
+- React Context API 기반 BLE 연결 상태 관리
+- ESP32 연결 및 급수 제어 인터페이스 구현
+- AI 식물 상담 채팅 UI 및 응답 처리 구현
+
+**Troubleshooting**
+
+<details>
+<summary>BLE 연결 끊김에 따른 화면 접근 구조 개선</summary>
 
 <br>
 
-<a href="https://github.com/jss229510/mobile-app">
-  <img src="https://img.shields.io/badge/View_Repository-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+- **문제:** 모바일 환경에서 설정 화면으로 이동할 때 ESP32 BLE 연결이 끊기는 현상 발생
+- **원인:** 화면 이동 과정에서 연결이 끊기는 현상을 확인했으나 정확한 연결 해제 원인은 확인하지 못함
+- **해결:** BLE 설정 기능을 메인 관리 페이지의 식물 상태 카드에서 접근하도록 화면 구조 변경
+- **결과:** 변경된 화면 접근 구조에서 BLE 연결 기능이 정상적으로 동작하는 것을 확인
+
+</details>
+
+<details>
+<summary>AI 상담 API 응답 처리 개선</summary>
+
+<br>
+
+- **문제:** AI 서버에서 답변이 생성되었으나 프론트엔드에 서버 연결 오류 표시
+- **원인:** API 응답 수신 또는 데이터 처리 과정의 문제 가능성 확인
+- **해결:** 요청 타임아웃을 35초로 설정하고 복수의 응답 구조를 처리하도록 수정
+- **결과:** AI 응답 처리 방식을 개선하고 요청 실패 시 센서 데이터 기반 대체 안내 제공
+
+</details>
+
+<br>
+
+<a href="https://github.com/jss229510/Refresh">
+  <img src="https://img.shields.io/badge/Refresh_Repository-0F172A?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br>
@@ -108,7 +137,7 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 식물 �
 
 ### Database
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,postgres,oracle&theme=dark" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,oracle&theme=dark" />
 
 ### Data Processing
 
@@ -130,6 +159,7 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 식물 �
 - 임베딩 및 벡터 데이터베이스
 - Ollama 기반 로컬 LLM 활용
 - Python 기반 머신러닝 및 데이터 분석
+- PostgreSQL 기반 데이터베이스 설계 및 활용
 - Spring Boot 기반 백엔드 개발 심화
 
 <br>
@@ -140,14 +170,6 @@ ESP32 기반 스마트 화분과 웹 애플리케이션을 연동하여 식물 �
 | :--- | :--- | :--- |
 | 성결대학교 | 정보통신공학과 | 2027.02 졸업 예정 |
 | 솔데스크 | LLM & RAG 기반 AI 에이전트 서비스 개발 | 2026.08 ~ 2027.02 |
-
-<br>
-
-## GitHub Contributions
-
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contributions" />
-</div>
 
 <br>
 
